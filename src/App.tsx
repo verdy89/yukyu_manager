@@ -236,7 +236,6 @@ function GrantsPanel({ data, setData, result, now }: { data: AppData; setData: S
           </button>
         )}
       </form>
-      <p className="hint">無効になる日付は付与日の2年後が入ります。この日の当日からは使えません。</p>
     </section>
   )
 }

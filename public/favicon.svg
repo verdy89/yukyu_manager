@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- カレンダー本体 -->
+  <rect x="6" y="10" width="52" height="48" rx="8" fill="#fff" stroke="#23262b" stroke-width="4"/>
+  <!-- 見出し帯 -->
+  <path d="M6 18a8 8 0 0 1 8-8h36a8 8 0 0 1 8 8v6H6z" fill="#2f6fd6" stroke="#23262b" stroke-width="4" stroke-linejoin="round"/>
+  <!-- リング -->
+  <rect x="18" y="4" width="6" height="12" rx="3" fill="#23262b"/>
+  <rect x="40" y="4" width="6" height="12" rx="3" fill="#23262b"/>
+  <!-- 有給（青）と有給以外の休み（緑）の日 -->
+  <rect x="14" y="31" width="10" height="9" rx="2" fill="#2f6fd6"/>
+  <rect x="27" y="31" width="10" height="9" rx="2" fill="#2f6fd6"/>
+  <rect x="40" y="31" width="10" height="9" rx="2" fill="#e3e1da"/>
+  <rect x="14" y="44" width="10" height="9" rx="2" fill="#e3e1da"/>
+  <rect x="27" y="44" width="10" height="9" rx="2" fill="#2e9e6a"/>
+  <rect x="40" y="44" width="10" height="9" rx="2" fill="#e3e1da"/>
+</svg>
